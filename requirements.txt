@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+boto3
+opensearch-py
+sentence-transformers
+pydantic
+pydantic-settings
